@@ -300,7 +300,7 @@ body.voyaging{overflow:hidden}
   function searchResults(restoreFile) {
     var query = search.value.trim().toLowerCase();
     if (!query) { closeResults(); return; }
-    el('full-search').href = 'obsidian://search?vault=' + encodeURIComponent(graph.vault) + '&query=' + encodeURIComponent(search.value);
+    el('full-search').href = '#';
     var terms = query.split(/\s+/);
     var matches = order.filter(function (i) {
       return terms.every(function (v) {
@@ -410,7 +410,7 @@ body.voyaging{overflow:hidden}
       text('panel-heading','节点详情'); text('name',label(i));
       focusedList=toggle.checked ? similar[i].concat(adjacent[i]) : adjacent[i]; focusedList.forEach(function(k){near[k]=true;});
       text('description',n.kind+' · '+adjacent[i].length+' 个直接关联'+(toggle.checked ? ' · '+similar[i].length+' 个语义相似' : ''));
-      link.href = 'obsidian://open?vault='+encodeURIComponent(graph.vault)+'&file='+n.file;
+      link.href = 'https://github.com/JaydenWuGang123/personal-knowledge-public/blob/main/'+encodeURIComponent('知识库模板')+'/'+decodeURIComponent(n.file).split('/').map(encodeURIComponent).join('/');
     }
     related(panel); invalidate();
   }
@@ -975,6 +975,11 @@ window.kbSolutionRequest = (function () {
     } else { fail(404); }
   };
 }());
+
+document.getElementById('full-search').addEventListener('click',function (event) {
+  event.preventDefault();
+  document.getElementById('find-launch').click();
+});
 (function(){
 'use strict';
 function el(id){return document.getElementById(id);}
