@@ -1,0 +1,10 @@
+{
+  "hermes_image": "nousresearch/hermes-agent@sha256:0baca7f8fc79c3cac0b06d3537e8d2e98b5ee1283f2d7d73a763d42cabfa579b",
+  "model_name": "Qwen/Qwen3.5-4B",
+  "model_repo": "ggml-org/Qwen3.5-4B-GGUF",
+  "model_revision": "8d43d974efc48399cb58957ad49c8b26bf5a109c",
+  "model_file": "Qwen3.5-4B-Q4_K_M.gguf",
+  "model_sha256": "217002fa8008ef4fc6d548353a3aebef055a96e6ff8e0e2c0953ef8254a89c14",
+  "llama_native_sha256": "19614e1c2e6a670b3a13064d16e1e7d2b9a39494871ce768ca1818899434d57b",
+  "llama_cpu_image": "ghcr.io/ggml-org/llama.cpp@sha256:df64ba4823d816624f4e14e6e79da6d1f876925905a7a4fb72a1ec868d5b5959"
+}

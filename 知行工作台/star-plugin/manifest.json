@@ -1,0 +1,9 @@
+{
+  "id": "personal-knowledge-stars",
+  "name": "个人知识星图",
+  "version": "1.6.7",
+  "minAppVersion": "1.5.0",
+  "description": "在本机仓库中离线浏览和搜索个人知识星图。",
+  "author": "个人知识库",
+  "isDesktopOnly": false
+}

@@ -5,7 +5,7 @@
 - [看完整架构](docs/architecture.md) · 了解采集、归档、检索、手机同步和备份怎样协作。
 - [立即体验](https://jaydenwugang123.github.io/personal-knowledge-public/) · 用三篇虚构笔记试一次「找回上次的解法」。
 - [创建自己的知识库](https://github.com/JaydenWuGang123/personal-knowledge-public/generate) · 用这套模板创建自己的 GitHub 仓库。
-- [三分钟上手](docs/start.md) · 把模板打开成自己的 Obsidian 知识库。
+- [三分钟上手](docs/start.md) · 一次初始化自己的 Obsidian 知识库、星图和知行工作台。
 
 ## 先试一个问题
 

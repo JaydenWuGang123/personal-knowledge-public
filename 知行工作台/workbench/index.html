@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>知行 · 个人智能体</title>
+<link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#workspace">跳至工作区</a>
+<aside class="rail" aria-label="工作台导航">
+  <a href="#workspace" class="brand">
+    <span class="brand-symbol" aria-hidden="true"><i></i></span>
+    <span>知行<small>个人智能体</small></span>
+  </a>
+  <nav id="tabs" aria-label="功能">
+    <button data-tab="solutions" class="nav">
+      <span class="nav-icon" aria-hidden="true">⌕</span><span>找回解法</span>
+    </button>
+    <button data-tab="cards" class="nav current" aria-current="page">
+      <span class="nav-icon" aria-hidden="true">▤</span><span>收件箱</span><span class="nav-count" id="count-pending" aria-label="待复核数量">–</span>
+    </button>
+    <button data-tab="skills" class="nav">
+      <span class="nav-icon" aria-hidden="true">◇</span><span>技能审批</span><span class="nav-count" id="count-skills" aria-label="待审批数量">–</span>
+    </button>
+    <button data-tab="coverage" class="nav">
+      <span class="nav-icon" aria-hidden="true">≡</span><span>采集来源</span>
+    </button>
+    <button data-tab="runs" class="nav">
+      <span class="nav-icon" aria-hidden="true">◷</span><span>运行记录</span>
+    </button>
+  </nav>
+  <div class="rail-foot">
+    <span class="status-orb" aria-hidden="true"></span>
+    <div><span id="rail-status">本机工作区</span><small id="last-run">正在读取运行记录</small></div>
+  </div>
+</aside>
+<main id="workspace" class="main" tabindex="-1">
+  <header class="top">
+    <h1 id="view-title" tabindex="-1">收件箱</h1>
+    <span class="top-mode" id="top-mode">连接中</span>
+  </header>
+  <p id="status" class="status" role="status" aria-live="polite">正在连接本机工作区。</p>
+  <section id="review-section" class="section" aria-label="复核工作区">
+    <div id="review-grid" class="review-grid">
+      <aside id="queue" class="queue" aria-label="复核队列">
+        <div id="solution-search" class="solution-search" hidden>
+          <label for="solution-query">搜索已采纳解法</label>
+          <input id="solution-query" type="search" maxlength="120" autocomplete="off" aria-controls="records" placeholder="输入遇到的问题">
+        </div>
+        <div class="queue-header">
+          <div id="filter" class="filter" role="group" aria-label="筛选经验">
+            <button data-filter="pending" aria-pressed="true">待复核</button>
+            <button data-filter="all" aria-pressed="false">全部</button>
+            <button data-filter="saved" aria-pressed="false">已入库 <span id="count-saved">–</span></button>
+          </div>
+          <span id="queue-count" class="queue-count" aria-live="polite"></span>
+        </div>
+        <div id="records" class="records" aria-label="候选记录"></div>
+        <p class="queue-shortcuts"><kbd>J</kbd> <kbd>K</kbd> 切换记录</p>
+      </aside>
+      <article id="detail" class="detail" tabindex="-1" aria-label="记录详情"></article>
+    </div>
+  </section>
+  <section id="run-section" class="section run-section" hidden aria-label="定时任务与回执">
+    <div id="run-list" class="run-list"></div>
+  </section>
+  <section id="coverage-section" class="section" hidden aria-label="对话归档来源">
+    <div id="coverage-list" class="run-list"></div>
+  </section>
+</main>
+</body>
+</html>
